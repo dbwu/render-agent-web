@@ -2,7 +2,7 @@
 
 这是 [RenderLab Web](../README.md) 的 MVP 演示。用一条 12 秒汽车广告走查从纯文本 Prompt 到整片交付的操作。所有审核和交付记录只保存在演示浏览器内，不连接生产服务、模型或真实接收方。
 
-构建后，双击仓库根目录下的 `dist/RenderLab.html`。跨题材走查请打开 `dist/RenderLab-Web.html`。参考素材、白模、质检与修复可在[汽车广告专项工作台](../full/UX-Guide.md)中体验。下文的镜头数、帧率和审核条件仅适用于本演示。
+双击仓库根目录下的 `dist/RenderLab.html`。跨题材走查请打开 `dist/RenderLab-Web.html`。参考素材、白模、质检与修复可在[汽车广告专项工作台](../full/UX-Guide.md)中体验。下文的镜头数、帧率和审核条件仅适用于本演示。
 
 ## 两种视图如何配合
 

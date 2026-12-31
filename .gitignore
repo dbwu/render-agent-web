@@ -1,5 +1,8 @@
 node_modules/
-dist/
+**/dist/*
+!/dist/RenderLab-Web.html
+!/dist/RenderLab.html
+!/dist/RenderLab-Full.html
 .vite/
 *.log
 .DS_Store

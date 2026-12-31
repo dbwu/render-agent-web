@@ -1,6 +1,6 @@
 # RenderLab Full · 汽车广告制作、质检和审核
 
-这是 [RenderLab Web](../README.md) 的汽车广告专项工作台。构建后双击仓库根目录下的 `dist/RenderLab-Full.html` 即可离线使用，默认打开调试视图。五个场景分别保存本次会话的进度。刷新恢复演示初始状态，右上角的重置按钮只重置当前场景。
+这是 [RenderLab Web](../README.md) 的汽车广告专项工作台。双击仓库根目录下的 `dist/RenderLab-Full.html` 即可离线使用，默认打开调试视图。五个场景分别保存本次会话的进度。刷新恢复演示初始状态，右上角的重置按钮只重置当前场景。
 
 下文的车辆素材、三镜结构、产品审核项和节点数量来自这个案例。跨题材走查请打开 `dist/RenderLab-Web.html`。只需演示纯文本入口和逐次调用回放时，可打开 `dist/RenderLab.html` 并按 [MVP 走查说明](../mvp/README.md)操作。
 

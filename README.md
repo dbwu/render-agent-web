@@ -4,13 +4,13 @@ RenderLab 是渲染 Agent 的交互原型。默认进入调试视图，可查看
 
 ## 打开工作台
 
-已有交付文件时，双击对应的 HTML 即可离线使用。建议保留三份文件的相对位置，便于从通用版的「版本入口」打开专题演示。单个 HTML 可以独立播放和操作。构建输出与依赖目录不提交到 Git。
+仓库的 `dist/` 目录已包含三份可独立打开的 HTML。克隆后直接双击，或在 GitHub 打开下表链接，选择 **Download raw file** 下载到本地。无需安装 Node.js 或启动服务。把三份文件保存在同一目录并保留原文件名，就能通过通用版的「版本入口」打开另两版。
 
 | 入口 | 适合走查的内容 | 说明 |
 | --- | --- | --- |
-| `dist/RenderLab-Web.html` | 通用版，按项目和流程切换，查看逐次调用与人工审核 | 下文 |
-| `dist/RenderLab.html` | 纯文本 MVP，包含创作视图和调试视图 | [MVP 操作指引](mvp/README.md) |
-| `dist/RenderLab-Full.html` | 汽车广告完整版，含多种路径、白模、任务图、试片与正式审核 | [完整版走查](full/UX-Guide.md) |
+| [`dist/RenderLab-Web.html`](dist/RenderLab-Web.html) | 通用版，按项目和流程切换，查看逐次调用与人工审核 | 下文 |
+| [`dist/RenderLab.html`](dist/RenderLab.html) | 纯文本 MVP，包含创作视图和调试视图 | [MVP 操作指引](mvp/README.md) |
+| [`dist/RenderLab-Full.html`](dist/RenderLab-Full.html) | 汽车广告完整版，含多种路径、白模、任务图、试片与正式审核 | [完整版走查](full/UX-Guide.md) |
 
 ## 通用版走查
 
@@ -48,7 +48,7 @@ npm test
 npm run build
 ```
 
-构建依次执行三份 Vue 类型检查，并由 `tools/build.mjs` 将脚本、样式、图标和所需媒体内嵌至三份页面。无需访问 CDN。
+构建依次执行三份 Vue 类型检查，并由 `tools/build.mjs` 将脚本、样式、图标和所需媒体内嵌至三份页面。无需访问 CDN。更新工作台后，重新构建并将有变化的离线页面随源码一起提交。其他构建产物和依赖目录仍由 Git 忽略。
 
 ## 新增案例
 
