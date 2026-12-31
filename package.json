@@ -1,0 +1,24 @@
+{
+  "name": "render-agent-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:mvp": "vite --open /mvp/",
+    "dev:full": "vite --open /full/",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs mvp/tests/*.test.mjs full/*.test.mjs",
+    "typecheck": "vue-tsc --noEmit && vue-tsc -p mvp --noEmit && vue-tsc -p full --noEmit",
+    "build": "npm run typecheck && node tools/build.mjs"
+  },
+  "dependencies": {
+    "lucide-vue-next": "0.525.0",
+    "vue": "3.5.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.0",
+    "typescript": "5.8.3",
+    "vite": "7.1.12",
+    "vue-tsc": "3.0.8"
+  }
+}
